@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Ali Raza | Food Technologist & Packaging Innovation</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#143D30',
+              light: '#1E5644',
+              dark: '#0D2920'
+            },
+            ivory: '#FAF9F6',
+            sage: {
+              DEFAULT: '#E6F0EC',
+              dark: '#CFE2DA'
+            },
+            terracotta: {
+              DEFAULT: '#C86D3B',
+              light: '#FDF3EE',
+              dark: '#A8572B'
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Print stylesheet for clean PDF export */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background-color: #ffffff !important;
+        color: #111827 !important;
+      }
+      section {
+        padding-top: 1.5rem !important;
+        padding-bottom: 1.5rem !important;
+        break-inside: avoid;
+      }
+      .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl {
+        box-shadow: none !important;
+        border: 1px solid #e5e7eb !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-ivory text-slate-800 font-sans antialiased selection:bg-forest selection:text-white">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-forest/10 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand / Monogram -->
+        <a href="#" class="flex items-center gap-3 group">
+          <span class="w-10 h-10 rounded-xl bg-forest text-white font-serif font-bold text-lg flex items-center justify-center shadow-sm group-hover:bg-forest-light transition-colors">
+            MR
+          </span>
+          <div class="leading-tight">
+            <span class="block font-serif font-bold text-forest text-base sm:text-lg tracking-tight">Muhammad Ali Raza</span>
+            <span class="block text-[11px] uppercase tracking-wider text-slate-500 font-medium">Food Technologist</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-700">
+          <a href="#about" class="hover:text-forest transition-colors py-1">About</a>
+          <a href="#experience" class="hover:text-forest transition-colors py-1">Experience</a>
+          <a href="#research" class="hover:text-forest transition-colors py-1">Innovation &amp; Research</a>
+          <a href="#education" class="hover:text-forest transition-colors py-1">Education</a>
+          <a href="#skills" class="hover:text-forest transition-colors py-1">Skills</a>
+          <a href="#contact" class="hover:text-forest transition-colors py-1">Contact</a>
+        </nav>
+
+        <!-- Actions & Mobile Hamburger -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button
+            onclick="window.print()"
+            title="Print or Save Portfolio as PDF"
+            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-forest text-white text-xs sm:text-sm font-medium hover:bg-forest-light transition-all shadow-sm cursor-pointer"
+          >
+            <i class="fa-solid fa-file-pdf text-terracotta-light"></i>
+            <span>Print / Save PDF</span>
+          </button>
+
+          <button
+            id="mobile-menu-btn"
+            aria-label="Toggle Menu"
+            class="md:hidden p-2.5 rounded-xl text-forest hover:bg-sage transition-colors cursor-pointer"
+          >
+            <i class="fa-solid fa-bars text-lg" id="menu-icon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-forest/10 px-4 pt-2 pb-5 space-y-1 shadow-lg">
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-sage hover:text-forest">About</a>
+      <a href="#experience" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-sage hover:text-forest">Experience</a>
+      <a href="#research" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-sage hover:text-forest">Innovation &amp; Research</a>
+      <a href="#education" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-sage hover:text-forest">Education</a>
+      <a href="#skills" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-sage hover:text-forest">Skills</a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-medium text-slate-700 hover:bg-sage hover:text-forest">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="relative pt-12 pb-16 sm:pt-20 sm:pb-24 overflow-hidden border-b border-forest/10">
+      <!-- Subtle decorative background geometry -->
+      <div class="absolute inset-0 pointer-events-none opacity-40" aria-hidden="true">
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-sage blur-3xl"></div>
+        <div class="absolute bottom-0 left-10 w-72 h-72 rounded-full bg-terracotta-light blur-3xl"></div>
+      </div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <!-- Eyebrow Badge -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sage border border-forest/15 text-forest text-xs sm:text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+            <span>Food Technologist &bull; Quality Assurance &bull; Sustainable Packaging Innovation</span>
+          </div>
+
+          <!-- Name & Location -->
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-forest tracking-tight leading-tight">
+            Muhammad Ali Raza
+          </h1>
+          <p class="mt-3 inline-flex items-center gap-2 text-sm sm:text-base font-medium text-terracotta">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Faisalabad, Pakistan</span>
+          </p>
+
+          <!-- Summary -->
+          <p class="mt-6 text-base sm:text-lg text-slate-700 leading-relaxed">
+            Food Science and Technology graduate specializing in Food Safety and Quality Management, with over three years of progressive industrial experience in snack food manufacturing. Bridging factory-floor formulation and flexible packaging optimization (BOPP/LDPE) with bio-based zein barrier research and renewable agri-tech entrepreneurship.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="mt-8 flex flex-wrap items-center gap-3.5 no-print">
+            <a
+              href="#experience"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-forest text-white text-sm font-semibold hover:bg-forest-light transition-all shadow-sm"
+            >
+              <span>Explore Experience &amp; Research</span>
+              <i class="fa-solid fa-arrow-down text-xs"></i>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/muhammadaliraza2001"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white text-forest border border-forest/20 text-sm font-semibold hover:bg-sage/60 transition-all shadow-sm"
+            >
+              <i class="fa-brands fa-linkedin text-[#0A66C2] text-base"></i>
+              <span>LinkedIn Profile</span>
+            </a>
+
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-terracotta-light text-terracotta-dark border border-terracotta/25 text-sm font-semibold hover:bg-terracotta hover:text-white transition-all"
+            >
+              <i class="fa-regular fa-envelope"></i>
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Key Metrics Bar (4 Cards) -->
+        <div class="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div class="bg-white rounded-2xl p-6 border border-forest/10 shadow-sm hover:border-forest/30 transition-colors">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Experience</span>
+              <span class="w-8 h-8 rounded-lg bg-sage text-forest flex items-center justify-center text-sm">
+                <i class="fa-solid fa-industry"></i>
+              </span>
+            </div>
+            <p class="font-serif text-3xl font-bold text-forest">3+ Years</p>
+            <p class="mt-1 text-sm text-slate-600">Industrial Snack Manufacturing</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-forest/10 shadow-sm hover:border-forest/30 transition-colors">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Academic Excellence</span>
+              <span class="w-8 h-8 rounded-lg bg-sage text-forest flex items-center justify-center text-sm">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </span>
+            </div>
+            <p class="font-serif text-3xl font-bold text-forest">3.47 / 4.00</p>
+            <p class="mt-1 text-sm text-slate-600">M.Sc. CGPA at NIFSAT, UAF</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-forest/10 shadow-sm hover:border-forest/30 transition-colors">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Publications</span>
+              <span class="w-8 h-8 rounded-lg bg-terracotta-light text-terracotta flex items-center justify-center text-sm">
+                <i class="fa-solid fa-file-lines"></i>
+              </span>
+            </div>
+            <p class="font-serif text-3xl font-bold text-forest">2</p>
+            <p class="mt-1 text-sm text-slate-600">Published Conference Abstracts</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-forest/10 shadow-sm hover:border-forest/30 transition-colors">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Venture Incubation</span>
+              <span class="w-8 h-8 rounded-lg bg-terracotta-light text-terracotta flex items-center justify-center text-sm">
+                <i class="fa-solid fa-solar-panel"></i>
+              </span>
+            </div>
+            <p class="font-serif text-3xl font-bold text-forest">NICF</p>
+            <p class="mt-1 text-sm text-slate-600">AgriSun Startup Founder</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT & INNOVATION PHILOSOPHY -->
+    <section id="about" class="py-16 sm:py-24 bg-white border-b border-forest/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">About &amp; Philosophy</span>
+            <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-forest leading-tight">
+              From Factory-Floor Precision to Upstream Eco-Design
+            </h2>
+            <div class="mt-6 p-6 rounded-2xl bg-sage/60 border border-forest/10">
+              <p class="font-serif italic text-forest text-base sm:text-lg leading-relaxed">
+                “A food product should never force a choice between sensory appeal, shelf stability, and environmental responsibility.”
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5 text-slate-700 text-base leading-relaxed">
+            <p>
+              My career has been shaped at the intersection of live food manufacturing and applied research. Starting as an undergraduate Quality Assurance Intern at <strong class="font-semibold text-forest">Malik Sabir Foods</strong> and advancing to part-time and full-time <strong class="font-semibold text-forest">Quality Assurance Officer</strong>, I have gained firsthand responsibility for safeguarding food safety standards while actively modifying extruded and fried snack formulations and tuning multi-layered <strong class="font-semibold text-forest">BOPP and LDPE</strong> packaging films for crispness, barrier protection, and waste reduction.
+            </p>
+            <p>
+              Working directly on commercial production lines revealed a critical truth: while downstream quality assurance and incremental film adjustments protect product integrity, lasting sustainability requires rethinking product formulation and packaging architecture from the earliest design stage.
+            </p>
+            <p>
+              This perspective guides my broader innovation work—spanning laboratory research on <strong class="font-semibold text-forest">bio-based zein barrier coatings</strong> as sustainable alternatives to synthetic plastics, statistical HACCP validation in extruded snacks, and founding <strong class="font-semibold text-forest">AgriSun</strong> at the National Incubation Center Faisalabad to curb post-harvest fruit and vegetable losses through solar-powered dehydration. My focus is uniting industrial feasibility with circular packaging systems and sustainable food product design.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WORK EXPERIENCE (Interactive Vertical Timeline) -->
+    <section id="experience" class="py-16 sm:py-24 bg-ivory border-b border-forest/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Industrial Career</span>
+            <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-forest">Work Experience</h2>
+          </div>
+          <div class="bg-white px-4 py-2.5 rounded-xl border border-forest/15 shadow-sm">
+            <p class="font-semibold text-forest text-sm">Malik Sabir Foods</p>
+            <p class="text-xs text-slate-500">Snack Food Manufacturing Industry &bull; Faisalabad, Pakistan &bull; Feb 2023 – Present</p>
+          </div>
+        </div>
+
+        <!-- Vertical Timeline -->
+        <div class="relative border-l-2 border-forest/20 ml-3 sm:ml-6 space-y-8">
+          <!-- Role 1 -->
+          <div class="relative pl-7 sm:pl-10">
+            <span class="absolute -left-[9px] top-6 w-4 h-4 rounded-full bg-terracotta ring-4 ring-ivory"></span>
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-forest/10 shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <div>
+                  <span class="inline-block px-3 py-1 rounded-full bg-terracotta-light text-terracotta-dark text-xs font-semibold mb-2">
+                    Aug 2025 – Present &bull; Current Role
+                  </span>
+                  <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest">Quality Assurance Officer (Full-Time)</h3>
+                </div>
+                <span class="text-xs font-medium text-slate-500 bg-ivory px-3 py-1.5 rounded-lg border border-slate-200">
+                  Malik Sabir Foods &bull; Faisalabad
+                </span>
+              </div>
+              <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                <li class="flex items-start gap-3">
+                  <i class="fa-solid fa-circle-check text-forest mt-1 text-sm shrink-0"></i>
+                  <span>Modify extruded and fried snack formulations on the production floor in coordination with management to optimize crispness, sensory consistency, and line processability.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fa-solid fa-circle-check text-forest mt-1 text-sm shrink-0"></i>
+                  <span>Evaluate and adjust multi-layered flexible packaging films (BOPP and LDPE) to improve moisture and oxygen barrier performance, extend shelf life, and reduce packaging waste.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fa-solid fa-circle-check text-forest mt-1 text-sm shrink-0"></i>
+                  <span>Oversee in-process quality inspections, raw material and finished product testing, and critical control point (CCP) monitoring across active snack lines.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fa-solid fa-circle-check text-forest mt-1 text-sm shrink-0"></i>
+                  <span>Maintain GMP, GHP, and HACCP compliance, lead root-cause investigations and corrective/preventive actions (CAPA), and manage audit traceability records.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="relative pl-7 sm:pl-10">
+            <span class="absolute -left-[9px] top-6 w-4 h-4 rounded-full bg-forest ring-4 ring-ivory"></span>
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-forest/10 shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <div>
+                  <span class="inline-block px-3 py-1 rounded-full bg-sage text-forest text-xs font-semibold mb-2">
+                    Sep 2023 – Aug 2025
+                  </span>
+                  <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest">Quality Assurance Officer (Part-Time) &amp; Collaborative Thesis Researcher</h3>
+                </div>
+                <span class="text-xs font-medium text-slate-500 bg-ivory px-3 py-1.5 rounded-lg border border-slate-200">
+                  Malik Sabir Foods &bull; Faisalabad
+                </span>
+              </div>
+              <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                <li class="flex items-start gap-3">
+                  <i class="fa-solid fa-circle-check text-forest mt-1 text-sm shrink-0"></i>
+                  <span>Retained following undergraduate internship and employment offer; worked part-time alongside M.Sc. studies to supervise packaging integrity, CCP logs, and daily quality checks.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fa-solid fa-circle-check text-forest mt-1 text-sm shrink-0"></i>
+                  <span>Conducted Master's thesis research in direct collaboration with the company, evaluating industrial snack processing parameters and HACCP effectiveness.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Role 3 -->
+          <div class="relative pl-7 sm:pl-10">
+            <span class="absolute -left-[9px] top-6 w-4 h-4 rounded-full bg-forest/60 ring-4 ring-ivory"></span>
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-forest/10 shadow-sm hover:shadow-md transition-shadow">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <div>
+                  <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold mb-2">
+                    Feb 2023 – Apr 2023
+                  </span>
+                  <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest">Quality Assurance Intern</h3>
+                </div>
+                <span class="text-xs font-medium text-slate-500 bg-ivory px-3 py-1.5 rounded-lg border border-slate-200">
+                  Malik Sabir Foods &bull; Faisalabad
+                </span>
+              </div>
+              <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                <li class="flex items-start gap-3">
+                  <i class="fa-solid fa-circle-check text-forest mt-1 text-sm shrink-0"></i>
+                  <span>Completed a mandatory 10-week industrial internship as the Final Year Project for the B.Sc. (Hons.) degree, executing routine quality inspections, plant hygiene audits, and seal-integrity testing.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ENTREPRENEURSHIP & APPLIED RESEARCH -->
+    <section id="research" class="py-16 sm:py-24 bg-white border-b border-forest/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Ventures &amp; Scholarship</span>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-forest">Entrepreneurship &amp; Applied Research</h2>
+          <p class="mt-3 text-slate-600 text-sm sm:text-base">
+            Filter by domain or select any project card to view complete technical scope, publication details, and institutional affiliations.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter Tabs -->
+        <div class="mt-8 flex flex-wrap gap-2.5 no-print" role="tablist" aria-label="Research Category Filters">
+          <button
+            data-filter="all"
+            class="filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-forest text-white shadow-sm transition-all cursor-pointer"
+          >
+            All Projects (4)
+          </button>
+          <button
+            data-filter="entrepreneurship"
+            class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-ivory text-slate-700 border border-forest/15 hover:bg-sage transition-all cursor-pointer"
+          >
+            Entrepreneurship
+          </button>
+          <button
+            data-filter="packaging"
+            class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-ivory text-slate-700 border border-forest/15 hover:bg-sage transition-all cursor-pointer"
+          >
+            Packaging &amp; Materials
+          </button>
+          <button
+            data-filter="safety-ai"
+            class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-ivory text-slate-700 border border-forest/15 hover:bg-sage transition-all cursor-pointer"
+          >
+            Food Safety &amp; AI
+          </button>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6" id="research-grid">
+          <!-- Card 1: AgriSun -->
+          <article
+            data-category="entrepreneurship"
+            class="research-card bg-ivory rounded-2xl p-6 sm:p-7 border border-forest/15 flex flex-col justify-between hover:border-terracotta transition-all shadow-sm"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-terracotta-light text-terracotta-dark text-xs font-semibold">
+                  Entrepreneurship &bull; NICF
+                </span>
+                <span class="text-xs font-medium text-slate-500">Faisalabad, Pakistan</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-forest">Founder — AgriSun</h3>
+              <p class="text-xs font-semibold text-slate-500 mt-1">National Incubation Center (NIC), Faisalabad</p>
+              <p class="mt-3 text-sm text-slate-700 leading-relaxed">
+                Founded an Agri-tech food preservation venture aimed at reducing post-harvest losses in fruits and vegetables through accessible renewable technology. Designed and built a low-cost solar greenhouse dehydrator with automated humidity-controlled moisture removal.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-forest/10 flex items-center justify-between">
+              <span class="text-xs font-medium text-forest">Solar Greenhouse Dehydration</span>
+              <button
+                onclick="openModal('agrisun')"
+                class="no-print inline-flex items-center gap-1.5 text-xs font-semibold text-terracotta hover:text-terracotta-dark cursor-pointer"
+              >
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Bio-Based Zein Coatings -->
+          <article
+            data-category="packaging"
+            class="research-card bg-ivory rounded-2xl p-6 sm:p-7 border border-forest/15 flex flex-col justify-between hover:border-forest transition-all shadow-sm"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-sage text-forest text-xs font-semibold">
+                  Packaging &amp; Materials
+                </span>
+                <span class="text-xs font-mono font-semibold text-slate-500">ID: AB-045 &bull; 2023</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-forest">Bio-Based Zein Coatings Investigation</h3>
+              <p class="text-xs font-semibold text-terracotta mt-1">“Zein: A Sustainable Frontier in Food Packaging Innovation”</p>
+              <p class="mt-3 text-sm text-slate-700 leading-relaxed">
+                Presented at P.S.F.S.T. 33rd All Pakistan Conference on Sustainable Approaches in Food &amp; Nutrition Sector. Co-authored investigation into renewable zein biopolymer barrier coatings for sustainable food packaging.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-forest/10 flex items-center justify-between">
+              <span class="text-xs font-medium text-slate-600 truncate max-w-[65%]">Authors: M. A. Raza*, A. Hassan, M. Arslan, U. T. Arshad</span>
+              <button
+                onclick="openModal('zein')"
+                class="no-print inline-flex items-center gap-1.5 text-xs font-semibold text-forest hover:text-terracotta cursor-pointer"
+              >
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: AI Applications in Retail Food Safety -->
+          <article
+            data-category="safety-ai"
+            class="research-card bg-ivory rounded-2xl p-6 sm:p-7 border border-forest/15 flex flex-col justify-between hover:border-forest transition-all shadow-sm"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-sage text-forest text-xs font-semibold">
+                  Food Safety &amp; AI
+                </span>
+                <span class="text-xs font-mono font-semibold text-slate-500">ID: AB-81 &bull; 2024</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-forest">AI Applications in Retail Food Safety</h3>
+              <p class="text-xs font-semibold text-terracotta mt-1">“Transforming Food Safety: The Role of Artificial Intelligence in Retail”</p>
+              <p class="mt-3 text-sm text-slate-700 leading-relaxed">
+                Presented at the 2nd National PKNC Conference. Explores emerging artificial intelligence applications for proactive food safety monitoring, traceability, and risk prevention across retail supply chains.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-forest/10 flex items-center justify-between">
+              <span class="text-xs font-medium text-slate-600 truncate max-w-[65%]">Authors: M. A. Raza*, A. Hassan, M. Arslan, U. M. Khan, F. Waheed</span>
+              <button
+                onclick="openModal('ai-safety')"
+                class="no-print inline-flex items-center gap-1.5 text-xs font-semibold text-forest hover:text-terracotta cursor-pointer"
+              >
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4: M.Sc. Thesis Research -->
+          <article
+            data-category="safety-ai"
+            class="research-card bg-ivory rounded-2xl p-6 sm:p-7 border border-forest/15 flex flex-col justify-between hover:border-forest transition-all shadow-sm"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-3 py-1 rounded-full bg-sage text-forest text-xs font-semibold">
+                  Food Safety &amp; Process Control
+                </span>
+                <span class="text-xs font-semibold text-slate-500">M.Sc. Thesis &bull; 2023 – 2025</span>
+              </div>
+              <h3 class="font-serif text-xl font-bold text-forest">HACCP Effectiveness in Extruded Snacks</h3>
+              <p class="text-xs font-semibold text-terracotta mt-1">“Analyzing the Effectiveness of HACCP in Mitigating Food Safety Risks in Extruded Snacks Products”</p>
+              <p class="mt-3 text-sm text-slate-700 leading-relaxed">
+                Supervised by Dr. Ali Hassan (Assistant Professor, NIFSAT, UAF). Evaluated industrial HACCP effectiveness in extruded snack manufacturing through production flow mapping, CCP validation, and statistical colour analysis.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-forest/10 flex items-center justify-between">
+              <span class="text-xs font-medium text-slate-600">NIFSAT, University of Agriculture, Faisalabad</span>
+              <button
+                onclick="openModal('thesis')"
+                class="no-print inline-flex items-center gap-1.5 text-xs font-semibold text-forest hover:text-terracotta cursor-pointer"
+              >
+                <span>View Details</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION & CERTIFICATIONS -->
+    <section id="education" class="py-16 sm:py-24 bg-ivory border-b border-forest/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Academic Credentials</span>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-forest">Education &amp; Certifications</h2>
+        </div>
+
+        <!-- Degrees Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- M.Sc. -->
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-forest/10 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-forest text-white text-xs font-semibold">2023 – Aug 2025</span>
+              <span class="px-3 py-1 rounded-full bg-sage text-forest text-xs font-bold">CGPA: 3.47 / 4.00</span>
+            </div>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest">
+              M.Sc. in Food Safety and Quality Management
+            </h3>
+            <p class="mt-1 text-sm font-medium text-slate-600">
+              National Institute of Food Science and Technology (NIFSAT), University of Agriculture, Faisalabad, Pakistan
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 text-sm text-slate-700">
+              <p class="font-semibold text-forest mb-1">Master's Thesis:</p>
+              <p class="italic text-slate-600">
+                “Analyzing the Effectiveness of HACCP in Mitigating Food Safety Risks in Extruded Snacks Products”
+              </p>
+            </div>
+          </div>
+
+          <!-- B.Sc. -->
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-forest/10 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-forest/85 text-white text-xs font-semibold">2019 – Jul 2023</span>
+              <span class="px-3 py-1 rounded-full bg-sage text-forest text-xs font-bold">CGPA: 3.34 / 4.00</span>
+            </div>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest">
+              B.Sc. (Hons.) in Food Science and Technology
+            </h3>
+            <p class="mt-1 text-sm font-medium text-slate-600">
+              National Institute of Food Science and Technology (NIFSAT), University of Agriculture, Faisalabad, Pakistan
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2.5">Relevant Coursework</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-lg bg-ivory border border-forest/15 text-xs font-medium text-forest">Food Product Development</span>
+                <span class="px-2.5 py-1 rounded-lg bg-ivory border border-forest/15 text-xs font-medium text-forest">Food Packaging</span>
+                <span class="px-2.5 py-1 rounded-lg bg-ivory border border-forest/15 text-xs font-medium text-forest">Confectionery and Snack Foods</span>
+                <span class="px-2.5 py-1 rounded-lg bg-ivory border border-forest/15 text-xs font-medium text-forest">Unit Operations in Food Processing</span>
+                <span class="px-2.5 py-1 rounded-lg bg-ivory border border-forest/15 text-xs font-medium text-forest">Food Chemistry</span>
+                <span class="px-2.5 py-1 rounded-lg bg-ivory border border-forest/15 text-xs font-medium text-forest">Instrumental Techniques in Food Analysis</span>
+                <span class="px-2.5 py-1 rounded-lg bg-ivory border border-forest/15 text-xs font-medium text-forest">Research Project and Scientific Writing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications Grid -->
+        <div class="mt-10">
+          <h3 class="font-serif text-xl font-bold text-forest mb-5">Professional Certifications &amp; Industry Training</h3>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="bg-white rounded-2xl p-5 border border-forest/10 shadow-sm flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-sage text-forest flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold text-terracotta">2025 &bull; Coursera</span>
+                <h4 class="font-semibold text-forest text-sm sm:text-base mt-0.5">Navigating Compliance in the Food and Beverage Industry</h4>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-5 border border-forest/10 shadow-sm flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-sage text-forest flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-flask-vial"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold text-terracotta">2024 &bull; Nestlé YEP Academy</span>
+                <h4 class="font-semibold text-forest text-sm sm:text-base mt-0.5">Food Product Development</h4>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-5 border border-forest/10 shadow-sm flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-sage text-forest flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-microscope"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold text-terracotta">2023 &bull; Nestlé Pakistan</span>
+                <h4 class="font-semibold text-forest text-sm sm:text-base mt-0.5">Milk Adulteration Challenges and Solutions</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TECHNICAL SKILLS, LANGUAGES & COMMUNITY SERVICE -->
+    <section id="skills" class="py-16 sm:py-24 bg-white border-b border-forest/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Core Competencies</span>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-forest">Technical Skills, Languages &amp; Leadership</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Product & Packaging Skills -->
+          <div class="bg-ivory rounded-2xl p-6 sm:p-7 border border-forest/10">
+            <div class="flex items-center gap-3 mb-5">
+              <span class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center">
+                <i class="fa-solid fa-box-open"></i>
+              </span>
+              <h3 class="font-serif text-xl font-bold text-forest">Product &amp; Packaging</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">Extruded &amp; fried snack formulation</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">Multi-layer flexible films (BOPP, LDPE)</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">Bio-based zein coatings</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">Shelf-life &amp; texture evaluation</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">Food product development</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">Unit operations in food processing</span>
+            </div>
+          </div>
+
+          <!-- Quality & Analysis Skills -->
+          <div class="bg-ivory rounded-2xl p-6 sm:p-7 border border-forest/10">
+            <div class="flex items-center gap-3 mb-5">
+              <span class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center">
+                <i class="fa-solid fa-chart-line"></i>
+              </span>
+              <h3 class="font-serif text-xl font-bold text-forest">Quality &amp; Analysis</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">HACCP, GMP &amp; GHP implementation</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">CCP monitoring</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">CAPA &amp; root-cause analysis</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">Statistical process control (ANOVA, instrumental colour analysis)</span>
+              <span class="px-3 py-1.5 rounded-xl bg-white border border-forest/15 text-xs sm:text-sm font-medium text-slate-800">Food laws &amp; regulatory compliance</span>
+            </div>
+          </div>
+
+          <!-- Languages -->
+          <div class="bg-ivory rounded-2xl p-6 sm:p-7 border border-forest/10">
+            <div class="flex items-center gap-3 mb-5">
+              <span class="w-10 h-10 rounded-xl bg-terracotta text-white flex items-center justify-center">
+                <i class="fa-solid fa-language"></i>
+              </span>
+              <h3 class="font-serif text-xl font-bold text-forest">Languages</h3>
+            </div>
+            <div class="space-y-3.5">
+              <div class="bg-white p-3.5 rounded-xl border border-forest/10">
+                <div class="flex justify-between items-center">
+                  <span class="font-semibold text-forest text-sm">English</span>
+                  <span class="px-2.5 py-0.5 rounded-md bg-sage text-forest text-xs font-bold">Proficient User C1</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-1">IELTS Academic Certified</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-forest/10">
+                <div class="flex justify-between items-center">
+                  <span class="font-semibold text-forest text-sm">German</span>
+                  <span class="px-2.5 py-0.5 rounded-md bg-terracotta-light text-terracotta-dark text-xs font-bold">Basic User A1</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-1">Beginner Level</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-forest/10">
+                <div class="flex justify-between items-center">
+                  <span class="font-semibold text-forest text-sm">Urdu &amp; Punjabi</span>
+                  <span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700 text-xs font-bold">Mother Tongue</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leadership, Memberships & Volunteering -->
+        <div class="mt-10 bg-sage/45 rounded-2xl p-6 sm:p-8 border border-forest/10">
+          <h3 class="font-serif text-2xl font-bold text-forest mb-6">Leadership, Memberships &amp; Volunteering</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="bg-white rounded-xl p-5 border border-forest/10 flex items-start gap-4">
+              <span class="w-9 h-9 rounded-lg bg-terracotta-light text-terracotta flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-hand-holding-medical"></i>
+              </span>
+              <div>
+                <span class="text-xs font-bold text-terracotta">Jan 2026</span>
+                <h4 class="font-semibold text-forest text-sm sm:text-base">Volunteer — 1-Week Free Medical Camp</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Hopian Society &bull; Faisalabad Dispensary</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-5 border border-forest/10 flex items-start gap-4">
+              <span class="w-9 h-9 rounded-lg bg-sage text-forest flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-podium-star fa-microphone-lines"></i>
+              </span>
+              <div>
+                <span class="text-xs font-bold text-terracotta">2024</span>
+                <h4 class="font-semibold text-forest text-sm sm:text-base">Seminar Organiser — The Role of Food Technologists in Halal Food Certification</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">NIFSAT, University of Agriculture, Faisalabad</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-5 border border-forest/10 flex items-start gap-4">
+              <span class="w-9 h-9 rounded-lg bg-sage text-forest flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-users"></i>
+              </span>
+              <div>
+                <span class="text-xs font-bold text-terracotta">2019 – Present</span>
+                <h4 class="font-semibold text-forest text-sm sm:text-base">Member — Pakistan Society of Food Scientists and Technologists (PSFST)</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">University of Agriculture, Faisalabad</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-5 border border-forest/10 flex items-start gap-4">
+              <span class="w-9 h-9 rounded-lg bg-sage text-forest flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-globe"></i>
+              </span>
+              <div>
+                <span class="text-xs font-bold text-terracotta">2020 – 2023</span>
+                <h4 class="font-semibold text-forest text-sm sm:text-base">Conference Participation</h4>
+                <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+                  33rd All Pakistan Food Conference (2023); Pak-Indonesia International Conferences on Vegetable Oils for Sustainable Development (2022); Palm Oil &amp; Its Future Perspectives (2020)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT & FOOTER -->
+    <section id="contact" class="py-16 sm:py-24 bg-forest text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-terracotta-light">Get in Touch</span>
+          <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-bold text-white">Connect &amp; Collaborate</h2>
+          <p class="mt-3 text-sage text-sm sm:text-base leading-relaxed">
+            Open to discussions on sustainable food product development, bio-based packaging research, quality systems, and international academic or R&amp;D collaborations.
+          </p>
+        </div>
+
+        <!-- Interactive Contact Cards -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <!-- Email Card -->
+          <div class="bg-forest-light/70 border border-white/15 rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="w-9 h-9 rounded-xl bg-white/10 text-terracotta-light flex items-center justify-center">
+                  <i class="fa-solid fa-envelope"></i>
+                </span>
+                <button
+                  onclick="copyText('malirazaft@gmail.com', 'Email address')"
+                  class="no-print px-2.5 py-1 rounded-lg bg-white/10 hover:bg-terracotta text-xs font-medium text-white transition-colors cursor-pointer"
+                >
+                  <i class="fa-regular fa-copy mr-1"></i>Copy
+                </button>
+              </div>
+              <p class="text-xs uppercase tracking-wider text-sage/80">Email</p>
+              <a href="mailto:malirazaft@gmail.com" class="mt-1 block font-medium text-sm text-white hover:underline break-all">
+                malirazaft@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Phone Card -->
+          <div class="bg-forest-light/70 border border-white/15 rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="w-9 h-9 rounded-xl bg-white/10 text-terracotta-light flex items-center justify-center">
+                  <i class="fa-solid fa-phone"></i>
+                </span>
+                <button
+                  onclick="copyText('+92 300 0700720', 'Phone number')"
+                  class="no-print px-2.5 py-1 rounded-lg bg-white/10 hover:bg-terracotta text-xs font-medium text-white transition-colors cursor-pointer"
+                >
+                  <i class="fa-regular fa-copy mr-1"></i>Copy
+                </button>
+              </div>
+              <p class="text-xs uppercase tracking-wider text-sage/80">Phone</p>
+              <a href="tel:+923000700720" class="mt-1 block font-medium text-sm text-white hover:underline">
+                +92 300 0700720
+              </a>
+            </div>
+          </div>
+
+          <!-- LinkedIn Card -->
+          <div class="bg-forest-light/70 border border-white/15 rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="w-9 h-9 rounded-xl bg-white/10 text-terracotta-light flex items-center justify-center">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </span>
+                <button
+                  onclick="copyText('https://www.linkedin.com/in/muhammadaliraza2001', 'LinkedIn URL')"
+                  class="no-print px-2.5 py-1 rounded-lg bg-white/10 hover:bg-terracotta text-xs font-medium text-white transition-colors cursor-pointer"
+                >
+                  <i class="fa-regular fa-copy mr-1"></i>Copy
+                </button>
+              </div>
+              <p class="text-xs uppercase tracking-wider text-sage/80">LinkedIn</p>
+              <a
+                href="https://www.linkedin.com/in/muhammadaliraza2001"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-1 block font-medium text-sm text-white hover:underline truncate"
+              >
+                linkedin.com/in/muhammadaliraza2001
+              </a>
+            </div>
+          </div>
+
+          <!-- Location Card -->
+          <div class="bg-forest-light/70 border border-white/15 rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="w-9 h-9 rounded-xl bg-white/10 text-terracotta-light flex items-center justify-center">
+                  <i class="fa-solid fa-location-dot"></i>
+                </span>
+                <button
+                  onclick="copyText('Faisalabad, Pakistan', 'Location')"
+                  class="no-print px-2.5 py-1 rounded-lg bg-white/10 hover:bg-terracotta text-xs font-medium text-white transition-colors cursor-pointer"
+                >
+                  <i class="fa-regular fa-copy mr-1"></i>Copy
+                </button>
+              </div>
+              <p class="text-xs uppercase tracking-wider text-sage/80">Location</p>
+              <p class="mt-1 font-medium text-sm text-white">Faisalabad, Pakistan</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <footer class="mt-14 pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sage/80">
+          <p>&copy; 2026 Muhammad Ali Raza. All rights reserved.</p>
+          <p>Food Technologist &bull; Quality Assurance, Product Formulation &amp; Sustainable Packaging</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Expandable Detail Modal -->
+  <div
+    id="detail-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4 no-print"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="bg-white rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-forest/15 relative animate-fadeIn">
+      <button
+        onclick="closeModal()"
+        aria-label="Close modal"
+        class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-ivory text-slate-600 hover:bg-sage hover:text-forest flex items-center justify-center transition-colors cursor-pointer"
+      >
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+
+      <span id="modal-badge" class="inline-block px-3 py-1 rounded-full bg-sage text-forest text-xs font-semibold mb-3"></span>
+      <h3 id="modal-title" class="font-serif text-2xl font-bold text-forest pr-8"></h3>
+      <p id="modal-subtitle" class="text-sm font-medium text-terracotta mt-1"></p>
+
+      <div id="modal-body" class="mt-5 space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed"></div>
+
+      <div class="mt-6 pt-4 border-t border-slate-100 flex justify-end">
+        <button
+          onclick="closeModal()"
+          class="px-5 py-2.5 rounded-xl bg-forest text-white text-sm font-semibold hover:bg-forest-light transition-colors cursor-pointer"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification for Copy Confirmation -->
+  <div
+    id="copy-toast"
+    class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 bg-forest-dark text-white px-4 py-3 rounded-xl shadow-xl border border-white/15 text-sm font-medium no-print"
+  >
+    <i class="fa-solid fa-circle-check text-terracotta-light"></i>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <script>
+    // Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuIcon.className = isHidden ? 'fa-solid fa-bars text-lg' : 'fa-solid fa-xmark text-lg';
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIcon.className = 'fa-solid fa-bars text-lg';
+      });
+    });
+
+    // Category Filter Tabs for Entrepreneurship & Research
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const researchCards = document.querySelectorAll('.research-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter');
+
+        // Update button styles
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-forest', 'text-white', 'shadow-sm');
+          b.classList.add('bg-ivory', 'text-slate-700', 'border', 'border-forest/15');
+        });
+        btn.classList.remove('bg-ivory', 'text-slate-700', 'border', 'border-forest/15');
+        btn.classList.add('bg-forest', 'text-white', 'shadow-sm');
+
+        // Filter cards
+        researchCards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          if (selected === 'all' || category === selected) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Project Detail Modal Data & Handlers
+    const modalData = {
+      agrisun: {
+        badge: 'Entrepreneurship • National Incubation Center (NICF)',
+        title: 'Founder — AgriSun',
+        subtitle: 'National Incubation Center (NIC), Faisalabad, Pakistan',
+        bullets: [
+          'Founded an Agri-tech food preservation venture aimed at reducing post-harvest losses in fruits and vegetables through accessible renewable technology.',
+          'Designed and built a low-cost solar greenhouse dehydrator featuring a wooden chassis, sloped glass cover, multi-tier drying trays, and a solar-powered, humidity-controlled exhaust fan to automate moisture removal.',
+          'Managed prototype engineering, energy-efficiency testing, and venture incubation milestones before concluding active operations to focus on M.Sc. research and full-time industrial work.'
+        ]
+      },
+      zein: {
+        badge: 'Packaging & Materials • Conference Abstract (ID: AB-045)',
+        title: 'Bio-Based Zein Coatings Investigation',
+        subtitle: '“Zein: A Sustainable Frontier in Food Packaging Innovation” (2023)',
+        bullets: [
+          'Venue: P.S.F.S.T. 33rd All Pakistan Conference on Sustainable Approaches in Food & Nutrition Sector.',
+          'Authors: Muhammad Ali Raza*, Ali Hassan, Muhammad Arslan and Umm e Tazeem Arshad.',
+          'Focus: Investigated maize-derived zein biopolymer coatings as biodegradable, renewable moisture and oxygen barrier alternatives to conventional synthetic food packaging films.'
+        ]
+      },
+      'ai-safety': {
+        badge: 'Food Safety & AI • Conference Abstract (ID: AB-81)',
+        title: 'AI Applications in Retail Food Safety',
+        subtitle: '“Transforming Food Safety: The Role of Artificial Intelligence in Retail” (2024)',
+        bullets: [
+          'Venue: 2nd National PKNC Conference.',
+          'Authors: Muhammad Ali Raza*, Ali Hassan, Muhammad Arslan, Usman Mir Khan and Fatima Waheed.',
+          'Focus: Examined how artificial intelligence, predictive monitoring, and automated traceability systems strengthen food safety compliance and reduce spoilage in retail food distribution.'
+        ]
+      },
+      thesis: {
+        badge: 'Food Safety & Process Control • M.Sc. Thesis (2023 – 2025)',
+        title: 'HACCP Effectiveness in Extruded Snacks',
+        subtitle: '“Analyzing the Effectiveness of HACCP in Mitigating Food Safety Risks in Extruded Snacks Products”',
+        bullets: [
+          'Supervision: Supervised by Dr. Ali Hassan, Assistant Professor, NIFSAT, University of Agriculture, Faisalabad.',
+          'Methodology & Scope: Evaluated HACCP effectiveness in commercial extruded snack manufacturing through production flow mapping, Critical Control Point (CCP) validation, and statistical colour analysis.'
+        ]
+      }
+    };
+
+    const modalEl = document.getElementById('detail-modal');
+    const modalBadge = document.getElementById('modal-badge');
+    const modalTitle = document.getElementById('modal-title');
+    const modalSubtitle = document.getElementById('modal-subtitle');
+    const modalBody = document.getElementById('modal-body');
+
+    function openModal(key) {
+      const item = modalData[key];
+      if (!item) return;
+
+      modalBadge.textContent = item.badge;
+      modalTitle.textContent = item.title;
+      modalSubtitle.textContent = item.subtitle;
+      modalBody.innerHTML = item.bullets
+        .map(
+          (point) =>
+            `<div class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-forest mt-1 text-sm shrink-0"></i><span>${point}</span></div>`
+        )
+        .join('');
+
+      modalEl.classList.remove('hidden');
+      modalEl.classList.add('flex');
+    }
+
+    function closeModal() {
+      modalEl.classList.add('hidden');
+      modalEl.classList.remove('flex');
+    }
+
+    // Close modal on backdrop click or Escape key
+    modalEl.addEventListener('click', (e) => {
+      if (e.target === modalEl) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modalEl.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+
+    // One-click Copy with iFrame-safe fallback and Toast Notification
+    let toastTimeout;
+    function copyText(text, label) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(`${label} copied: ${text}`);
+      } catch (err) {
+        showToast(`Unable to copy ${label}`);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('copy-toast');
+      const toastMessage = document.getElementById('toast-message');
+      toastMessage.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+  </script>
+</body>
+</html>
